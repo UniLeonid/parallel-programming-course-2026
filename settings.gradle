@@ -1,2 +1,3 @@
 include 'lab1'
 include 'lab2:student-java'
+include 'lab3:student-java'
