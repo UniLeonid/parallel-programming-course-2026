@@ -1,0 +1,5 @@
+impl lab3.stage2.VirtualAggregator, 5000 search templates, deadline 300 ms, 20 s + 5 s warm-up per rate, options {}
+   rate       n    p50ms    p99ms    maxms  late% partial% answered%  wrong  orphans  LIMIT  req/srch  threads   rssMB
+    200    4000    234.4    295.0    296.5   0.00    26.50     99.05      0        0      0      37.4       32       0   HOLDS
+    300    6000    236.8    294.9    315.2   0.02    24.30     99.10      0        0      0      37.4       32       0   HOLDS
+    400    8000    236.7    294.6    318.5   0.04    24.48     99.10      0        0      0      37.4       32       0   HOLDS
