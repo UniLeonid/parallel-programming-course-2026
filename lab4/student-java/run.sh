@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-exec python3 ../harness.py "$@" --cmd java -cp "$PWD/out" Main
+exec python3 ../harness.py "$@" --cmd java -cp "$PWD/build/classes/java/main" Main
